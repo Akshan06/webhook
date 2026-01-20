@@ -7,7 +7,7 @@ public class LoginTest {
 	@Test
 	void login()
 	{
-		System.out.println("LOGIN*s***");
+		System.out.println("hello*s***");
 	}
 
 }
